@@ -4,7 +4,7 @@
 
 ---
 
-Cloud & DevOps Engineer with hands-on experience in infrastructure automation, CI/CD pipelines, and containerized deployments across AWS and GCP. Background in ML/NLP and LLM-powered systems. Currently building cloud-native systems at Profintech.
+Cloud & DevOps Engineer with hands-on experience in infrastructure automation, CI/CD pipelines, and containerized deployments across AWS and GCP. Background in ML/NLP and LLM-powered systems.
 
 **What I work with:**
 
